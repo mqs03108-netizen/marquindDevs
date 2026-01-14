@@ -1,0 +1,2409 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>ABM Informática | Internet Fibra Óptica</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ✅ SEO básico -->
+<meta name="description" content="ABM Informática - Internet Fibra Óptica em Maracás-BA. Planos promocionais, instalação rápida e suporte local.">
+
+<!-- ✅ OPEN GRAPH (WhatsApp / Facebook) -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="ABM Informática">
+<meta property="og:title" content="ABM Informática | Internet Fibra Óptica em Maracás - BA">
+<meta property="og:description" content="Planos atualizados, instalação rápida e suporte local. Fale com a ABM e contrate pelo WhatsApp.">
+<meta property="og:url" content="https://SEU-DOMINIO-AQUI.com/">
+<meta property="og:image" content="https://SEU-DOMINIO-AQUI.com/logo-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<!-- ✅ TWITTER CARD -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ABM Informática | Internet Fibra Óptica em Maracás - BA">
+<meta name="twitter:description" content="Planos atualizados, instalação rápida e suporte local.">
+<meta name="twitter:image" content="https://SEU-DOMINIO-AQUI.com/logo-og.png">
+
+<!-- ✅ Favicon -->
+<link rel="icon" href="./logo.png">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+:root{
+  --primary:#ff7a00;
+  --dark:#111;
+  --gray:#f5f5f5;
+  --green:#25D366;
+  --blue:#1677ff;
+  --red:#e53935;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Segoe UI,sans-serif;color:#222;line-height:1.5}
+
+/* =========================================================
+   ✅ TOPBAR
+   ========================================================= */
+.topbar{
+  background:#0f0f0f;
+  color:#fff;
+  font-size:13px;
+  padding:10px 20px;
+}
+.topbar-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  flex-wrap:wrap;
+}
+.topbar-left, .topbar-right{
+  display:flex;
+  align-items:center;
+  gap:14px;
+  flex-wrap:wrap;
+}
+.topbar a{
+  color:#fff;
+  text-decoration:none;
+  opacity:.92;
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+}
+.topbar a:hover{opacity:1}
+.top-pill{
+  border:1px solid rgba(255,255,255,.18);
+  padding:8px 12px;
+  border-radius:999px;
+  background:rgba(255,255,255,.06);
+}
+.top-support{
+  background:rgba(255,122,0,.14);
+  border:1px solid rgba(255,122,0,.35);
+}
+
+/* =========================================================
+   ✅ HEADER
+   ========================================================= */
+header{
+  position:sticky;
+  top:0;
+  background:#fff;
+  z-index:1000;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:14px 20px;
+  border-bottom:1px solid #eee;
+}
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  min-width:220px;
+}
+.brand img{
+  width:44px;
+  height:44px;
+  object-fit:contain;
+  border-radius:12px;
+  display:block;
+}
+.brand .txt{
+  display:flex;
+  flex-direction:column;
+  gap:2px;
+}
+.brand .txt strong{font-size:16px}
+.brand .txt span{font-size:12px;color:#666}
+
+/* ✅ fallback bonito (se logo não carregar) */
+.brand-fallback{
+  width:44px;height:44px;border-radius:12px;
+  display:none;
+  align-items:center;
+  justify-content:center;
+  background:rgba(255,122,0,.12);
+  border:1px solid rgba(255,122,0,.25);
+  color:var(--primary);
+  font-weight:900;
+  font-size:12px;
+}
+
+nav{
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
+nav a{
+  text-decoration:none;
+  color:#222;
+  font-weight:800;
+  font-size:14px;
+  padding:10px 10px;
+  border-radius:12px;
+  transition:background .2s ease, transform .2s ease;
+}
+nav a:hover{
+  background:#fafafa;
+  transform:translateY(-1px);
+}
+
+.header-actions{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.header-cta{
+  background:var(--green);
+  color:#fff;
+  padding:10px 14px;
+  border-radius:999px;
+  text-decoration:none;
+  border:none;
+  cursor:pointer;
+  display:flex;
+  align-items:center;
+  gap:8px;
+  font-weight:900;
+  transition:filter .2s ease, transform .2s ease;
+}
+.header-cta:hover{filter:brightness(.95); transform:translateY(-1px);}
+.header-cta:active{transform:translateY(0);}
+
+.header-login-btn{
+  background:var(--primary);
+  color:#fff;
+  padding:10px 14px;
+  border-radius:999px;
+  text-decoration:none;
+  border:none;
+  cursor:pointer;
+  display:flex;
+  align-items:center;
+  gap:8px;
+  font-weight:900;
+  transition:filter .2s ease, transform .2s ease;
+}
+.header-login-btn:hover{filter:brightness(.95); transform:translateY(-1px);}
+.header-login-btn:active{transform:translateY(0);}
+
+.menu-btn{
+  display:none;
+  border:1px solid #eee;
+  background:#fff;
+  width:44px;
+  height:44px;
+  border-radius:14px;
+  cursor:pointer;
+  transition:transform .2s ease, filter .2s ease;
+}
+.menu-btn:hover{filter:brightness(.98); transform:translateY(-1px);}
+.menu-btn i{font-size:18px;color:#222}
+
+.mobile-menu{
+  display:none;
+  position:fixed;
+  top:0;
+  right:0;
+  width:min(88vw, 360px);
+  height:100vh;
+  background:#fff;
+  z-index:3500;
+  box-shadow:-18px 0 50px rgba(0,0,0,.18);
+  transform:translateX(102%);
+  transition:transform .22s ease;
+}
+.mobile-menu.open{transform:translateX(0);}
+.mobile-overlay{
+  display:none;
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.55);
+  z-index:3400;
+}
+.mobile-overlay.show{display:block;}
+.mm-head{
+  padding:16px;
+  border-bottom:1px solid #eee;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+}
+.mm-head strong{font-size:15px}
+.mm-close{
+  border:1px solid #eee;
+  background:#fff;
+  width:42px;height:42px;
+  border-radius:14px;
+  cursor:pointer;
+}
+.mm-links{
+  padding:12px 16px 18px;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+.mm-links a{
+  text-decoration:none;
+  color:#222;
+  font-weight:900;
+  padding:12px 12px;
+  border-radius:14px;
+  background:#fafafa;
+}
+.mm-actions{
+  padding:0 16px 18px;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+/* =========================================================
+   ✅ HERO
+   ========================================================= */
+.hero{
+  background:linear-gradient(135deg,#ff7a00,#ff9a3c);
+  color:#fff;
+  text-align:center;
+  padding:70px 20px 46px;
+}
+
+.hero h1{font-size:32px;margin-bottom:10px}
+.hero p{font-size:18px;margin-bottom:18px}
+
+.hero-chips{
+  display:flex;
+  gap:10px;
+  justify-content:center;
+  flex-wrap:wrap;
+  margin-bottom:18px;
+}
+.chip{
+  background:rgba(255,255,255,.18);
+  border:1px solid rgba(255,255,255,.28);
+  padding:10px 14px;
+  border-radius:999px;
+  font-weight:800;
+  font-size:13px;
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+}
+
+.hero .btns{
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  flex-wrap:wrap;
+}
+
+.hero .btns a{
+  background:#fff;
+  color:var(--primary);
+  padding:14px 30px;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:900;
+  transition:transform .2s ease, filter .2s ease;
+}
+.hero .btns a:hover{transform:translateY(-2px); filter:brightness(.98);}
+.hero .btns a:active{transform:translateY(0);}
+
+/* =========================================================
+   ✅ FORMULÁRIO RÁPIDO (novo)
+   ========================================================= */
+.quick{
+  padding:0 20px 26px;
+  background:linear-gradient(135deg,#ff7a00,#ff9a3c);
+}
+.quick-box{
+  max-width:980px;
+  margin:0 auto;
+  background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.22);
+  border-radius:18px;
+  padding:18px;
+  backdrop-filter: blur(6px);
+  text-align:left;
+}
+.quick-head{
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-bottom:12px;
+}
+.quick-head strong{font-size:16px;}
+.quick-head span{display:block;font-size:13px;opacity:.95;margin-top:2px;}
+.quick-form{
+  display:grid;
+  grid-template-columns:repeat(12,1fr);
+  gap:10px;
+}
+.qf{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+}
+.qf label{
+  font-size:12px;
+  font-weight:900;
+  text-transform:uppercase;
+  letter-spacing:.2px;
+  opacity:.95;
+}
+.qf input, .qf select{
+  width:100%;
+  padding:12px;
+  border-radius:14px;
+  border:1px solid rgba(255,255,255,.25);
+  background:rgba(255,255,255,.92);
+  outline:none;
+  font-size:14px;
+}
+.qf input:focus, .qf select:focus{
+  border-color:rgba(255,255,255,.6);
+  box-shadow:0 0 0 3px rgba(255,255,255,.18);
+}
+.qf.col-4{grid-column:span 4}
+.qf.col-3{grid-column:span 3}
+.qf.col-5{grid-column:span 5}
+.qf.col-12{grid-column:span 12}
+
+.quick-actions{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-top:10px;
+}
+.quick-actions button{
+  border:none;
+  background:#fff;
+  color:var(--primary);
+  font-weight:900;
+  padding:12px 14px;
+  border-radius:14px;
+  cursor:pointer;
+  transition:transform .2s ease, filter .2s ease;
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+}
+.quick-actions button:hover{transform:translateY(-1px); filter:brightness(.98);}
+.quick-actions .wa{
+  background:var(--green);
+  color:#fff;
+}
+.quick-note{
+  margin-top:10px;
+  font-size:12px;
+  opacity:.92;
+}
+
+/* =========================================================
+   ✅ BANNERS ROTATIVOS
+   ========================================================= */
+.banners{
+  background:linear-gradient(135deg,#ff7a00,#ff9a3c);
+  padding:0 20px 22px;
+}
+.banner-card{
+  max-width:980px;
+  margin:0 auto;
+  background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.22);
+  border-radius:18px;
+  padding:18px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  backdrop-filter: blur(6px);
+}
+.banner-left{
+  text-align:left;
+  display:flex;
+  flex-direction:column;
+  gap:4px;
+}
+.banner-left strong{font-size:16px;}
+.banner-left span{font-size:13px;opacity:.95;}
+.banner-right{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+}
+.banner-right button{
+  border:none;
+  background:#fff;
+  color:var(--primary);
+  font-weight:900;
+  padding:10px 14px;
+  border-radius:14px;
+  cursor:pointer;
+  transition:transform .2s ease, filter .2s ease;
+}
+.banner-right button:hover{transform:translateY(-1px); filter:brightness(.98);}
+.banner-dot{
+  display:flex;
+  justify-content:center;
+  gap:8px;
+  margin-top:10px;
+}
+.dot{
+  width:10px;height:10px;border-radius:50%;
+  border:1px solid rgba(255,255,255,.5);
+  background:rgba(255,255,255,.22);
+  cursor:pointer;
+}
+.dot.active{background:#fff;}
+
+/* =========================================================
+   ✅ AÇÕES
+   ========================================================= */
+.actions{
+  background:var(--gray);
+  padding:40px 20px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:20px;
+}
+
+.action{
+  background:#fff;
+  padding:22px;
+  border-radius:18px;
+  text-align:center;
+}
+
+.action i{
+  font-size:26px;
+  color:var(--primary);
+  margin-bottom:8px;
+}
+
+.action[data-action]{
+  cursor:pointer;
+  transition:transform .2s ease, box-shadow .2s ease, filter .2s ease;
+  border:1px solid #eee;
+}
+.action[data-action]:hover{
+  transform:translateY(-2px);
+  box-shadow:0 12px 24px rgba(0,0,0,.10);
+  filter:brightness(1.01);
+  border-color:rgba(255,122,0,.35);
+}
+.action small{
+  display:block;
+  margin-top:6px;
+  color:#666;
+  font-weight:700;
+  font-size:12px;
+}
+
+/* =========================================================
+   ✅ CENTRAL DE SUPORTE
+   ========================================================= */
+.support-center{
+  padding:60px 20px;
+  background:#fff;
+  text-align:center;
+}
+.support-center h2{font-size:28px;margin-bottom:8px;}
+.support-center p{color:#555;font-size:14px;max-width:920px;margin:0 auto 18px;}
+
+.support-grid{
+  max-width:980px;
+  margin:0 auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:14px;
+}
+.support-card{
+  background:#fafafa;
+  border:1px solid #eee;
+  border-radius:18px;
+  padding:18px;
+  text-align:left;
+  cursor:pointer;
+  transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.support-card:hover{
+  transform:translateY(-2px);
+  box-shadow:0 12px 22px rgba(0,0,0,.08);
+  border-color:rgba(255,122,0,.35);
+}
+.support-card i{
+  font-size:20px;
+  color:var(--primary);
+  margin-bottom:10px;
+  display:inline-block;
+}
+.support-card strong{display:block;font-size:15px;margin-bottom:6px;}
+.support-card span{display:block;font-size:13px;color:#666;line-height:1.4;}
+.support-card .pill{
+  margin-top:12px;
+  display:inline-flex;
+  gap:8px;
+  align-items:center;
+  background:#fff;
+  border:1px solid #eee;
+  padding:8px 12px;
+  border-radius:999px;
+  font-weight:900;
+  font-size:13px;
+}
+.support-card .pill i{font-size:14px;margin:0;color:var(--green);}
+
+/* =========================================================
+   ✅ STATUS DA REDE
+   ========================================================= */
+.net-status{
+  padding:0 20px 60px;
+  background:#fff;
+}
+.net-box{
+  max-width:980px;
+  margin:0 auto;
+  background:#fafafa;
+  border:1px solid #eee;
+  border-radius:18px;
+  padding:18px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  flex-wrap:wrap;
+}
+.net-left{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  text-align:left;
+}
+.net-icon{
+  width:46px;height:46px;border-radius:16px;
+  display:flex;align-items:center;justify-content:center;
+  background:rgba(22,119,255,.12);
+  color:var(--blue);
+  font-size:18px;
+}
+.net-left strong{display:block;font-size:15px;}
+.net-left span{display:block;font-size:13px;color:#666;margin-top:2px;}
+.net-right{
+  display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+}
+.status-pill{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:10px 14px;
+  border-radius:999px;
+  font-weight:900;
+  border:1px solid #eee;
+  background:#fff;
+}
+.status-dot{
+  width:10px;height:10px;border-radius:50%;
+  background:var(--green);
+}
+.status-pill.warn .status-dot{background:var(--primary);}
+.status-pill.down .status-dot{background:var(--red);}
+
+.net-right button{
+  border:none;
+  background:var(--primary);
+  color:#fff;
+  font-weight:900;
+  padding:10px 14px;
+  border-radius:14px;
+  cursor:pointer;
+  transition:transform .2s ease, filter .2s ease;
+}
+.net-right button:hover{transform:translateY(-1px); filter:brightness(.96);}
+
+/* =========================================================
+   ✅ NOVOS PLANOS
+   ========================================================= */
+.novos-planos{
+  padding:70px 20px;
+  background:linear-gradient(135deg,#ff7a00,#ff9a3c);
+  color:#fff;
+  text-align:center;
+}
+
+.novos-planos h2{
+  font-size:42px;
+  letter-spacing:.6px;
+  margin-bottom:10px;
+  text-transform:uppercase;
+}
+
+.novos-planos p{
+  opacity:.95;
+  margin:0 auto;
+  max-width:900px;
+  font-size:15px;
+}
+
+.novos-wrap{
+  margin:28px auto 0;
+  max-width:980px;
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+}
+
+.novo-item{
+  background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.22);
+  border-radius:18px;
+  padding:16px 18px;
+  display:grid;
+  grid-template-columns: 1fr 70px 1fr 1fr 140px;
+  gap:12px;
+  align-items:center;
+  backdrop-filter: blur(6px);
+  transition:transform .22s ease, filter .22s ease;
+  position:relative;
+  overflow:hidden;
+}
+
+.novo-item:hover{transform:translateY(-2px); filter:brightness(1.02);}
+
+.badge-line{
+  position:absolute;
+  top:12px;
+  left:12px;
+  background:rgba(37,211,102,.95);
+  color:#fff;
+  font-weight:900;
+  font-size:12px;
+  padding:6px 10px;
+  border-radius:999px;
+  display:none;
+}
+.novo-item.is-featured .badge-line{display:inline-flex;}
+
+.novo-left, .novo-mid, .novo-right{text-align:left;}
+
+.novo-tag{
+  font-size:12px;
+  opacity:.9;
+  letter-spacing:.3px;
+  text-transform:uppercase;
+}
+
+.novo-speed{
+  font-size:32px;
+  font-weight:900;
+  line-height:1;
+  margin-top:4px;
+}
+
+.novo-arrow{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:22px;
+  opacity:.95;
+}
+
+.novo-price{text-align:right;}
+.novo-price small{
+  display:block;
+  font-size:12px;
+  opacity:.9;
+  text-transform:uppercase;
+  letter-spacing:.2px;
+}
+.novo-price .valor{font-size:44px;font-weight:900;line-height:1;}
+.novo-price .mes{font-size:13px;opacity:.95;margin-top:4px;}
+
+.novo-contratar{display:flex; justify-content:flex-end;}
+.novo-contratar button{
+  width:100%;
+  border:none;
+  background:var(--green);
+  color:#fff;
+  font-weight:900;
+  padding:12px 14px;
+  border-radius:14px;
+  cursor:pointer;
+  transition:filter .2s ease, transform .2s ease;
+}
+.novo-contratar button:hover{filter:brightness(.95); transform:translateY(-1px);}
+.novo-contratar button:active{transform:translateY(0);}
+
+.novos-extra{
+  margin-top:18px;
+  opacity:.92;
+  font-weight:800;
+}
+
+/* =========================================================
+   ✅ COMPARATIVO
+   ========================================================= */
+.compare{
+  padding:60px 20px;
+  background:#fff;
+  text-align:center;
+}
+.compare h2{font-size:28px;margin-bottom:8px;}
+.compare p{color:#555;font-size:14px;max-width:920px;margin:0 auto 18px;}
+
+.table-wrap{
+  max-width:980px;
+  margin:0 auto;
+  border:1px solid #eee;
+  border-radius:18px;
+  overflow:hidden;
+}
+.compare table{
+  width:100%;
+  border-collapse:collapse;
+  background:#fff;
+}
+.compare th, .compare td{
+  padding:14px 12px;
+  border-bottom:1px solid #eee;
+  text-align:left;
+  font-size:14px;
+}
+.compare th{
+  background:#fafafa;
+  font-weight:900;
+}
+.badge-rec{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:6px 10px;
+  border-radius:999px;
+  background:rgba(37,211,102,.12);
+  border:1px solid rgba(37,211,102,.25);
+  color:#1b7a3a;
+  font-weight:900;
+  font-size:12px;
+}
+.compare .btn-mini{
+  border:none;
+  background:var(--green);
+  color:#fff;
+  font-weight:900;
+  padding:10px 12px;
+  border-radius:14px;
+  cursor:pointer;
+  transition:filter .2s ease, transform .2s ease;
+}
+.compare .btn-mini:hover{filter:brightness(.95); transform:translateY(-1px);}
+
+/* =========================================================
+   ✅ COBERTURA
+   ========================================================= */
+.coverage{
+  padding:60px 20px;
+  background:#fff;
+  text-align:center;
+}
+.coverage h2{font-size:28px;margin-bottom:8px;}
+.coverage p{color:#555;font-size:14px;max-width:860px;margin:0 auto 18px;}
+.coverage-box{
+  max-width:980px;
+  margin:0 auto;
+  background:#fafafa;
+  border:1px solid #eee;
+  border-radius:18px;
+  padding:18px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  flex-wrap:wrap;
+}
+.coverage-box .left{
+  text-align:left;
+  display:flex;
+  flex-direction:column;
+  gap:4px;
+}
+.coverage-box .left strong{font-size:16px;}
+.coverage-box .left span{font-size:13px;color:#666;}
+.coverage-box .right{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+}
+.coverage-box button, .coverage-box a{
+  border:none;
+  background:#fff;
+  border:1px solid #eee;
+  padding:10px 14px;
+  border-radius:14px;
+  cursor:pointer;
+  font-weight:900;
+  text-decoration:none;
+  color:#222;
+  transition:transform .2s ease, filter .2s ease;
+}
+.coverage-box button:hover, .coverage-box a:hover{transform:translateY(-1px); filter:brightness(.98);}
+.coverage-box .cta{
+  background:var(--primary);
+  border-color:rgba(255,122,0,.25);
+  color:#fff;
+}
+
+/* =========================================================
+   ✅ FEEDBACK / FAQ / TOAST
+   ========================================================= */
+.feedback{padding:60px 20px;background:#fff;}
+.feedback h2{text-align:center;font-size:28px;margin-bottom:8px}
+.feedback p.sub{text-align:center;color:#555;margin-bottom:18px;font-size:14px}
+
+.rating-summary{
+  max-width:980px;margin:0 auto 18px;background:#fafafa;border:1px solid #eee;border-radius:16px;
+  padding:16px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;
+}
+.rating-left{display:flex;align-items:center;gap:12px}
+.rating-badge{width:54px;height:54px;border-radius:16px;background:rgba(255,122,0,.12);display:flex;align-items:center;justify-content:center;color:var(--primary);font-size:22px}
+.rating-score{display:flex;flex-direction:column;gap:3px}
+.rating-score strong{font-size:18px}
+.stars{display:flex;gap:4px;color:#f5b301;font-size:14px}
+.rating-actions{display:flex;gap:10px;flex-wrap:wrap}
+.rating-actions a{
+  text-decoration:none;border:1px solid #eee;background:#fff;padding:10px 14px;border-radius:14px;color:#222;font-weight:900;
+  transition:transform .2s ease, filter .2s ease;
+}
+.rating-actions a:hover{transform:translateY(-1px); filter:brightness(.98)}
+
+.review-scroll{
+  max-width:980px;margin:0 auto;display:flex;gap:14px;overflow:auto;padding:8px 4px 14px;
+  scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;
+}
+.review-scroll::-webkit-scrollbar{height:10px}
+.review-scroll::-webkit-scrollbar-thumb{background:rgba(0,0,0,.15);border-radius:999px}
+.review-card{
+  min-width:280px;max-width:320px;scroll-snap-align:start;background:#fff;border:1px solid #eee;border-radius:16px;
+  padding:16px;box-shadow:0 10px 22px rgba(0,0,0,.05);
+}
+.review-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.review-user{display:flex;align-items:center;gap:10px}
+.avatar{width:40px;height:40px;border-radius:14px;background:rgba(255,122,0,.15);color:var(--primary);display:flex;align-items:center;justify-content:center;font-weight:900}
+.review-user strong{display:block;font-size:14px}
+.review-user span{display:block;font-size:12px;color:#666;margin-top:2px}
+.review-text{font-size:13px;color:#333;line-height:1.45}
+.review-badge{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:6px 10px;
+  border-radius:999px;
+  background:#fafafa;
+  border:1px solid #eee;
+  font-weight:900;
+  font-size:12px;
+  color:#333;
+}
+
+.faq{
+  max-width:980px;margin:24px auto 0;background:#fafafa;border:1px solid #eee;border-radius:18px;padding:18px;
+}
+.faq h3{font-size:18px;margin-bottom:10px;text-align:left}
+.faq-item{background:#fff;border:1px solid #eee;border-radius:14px;overflow:hidden;margin-top:10px}
+.faq-q{
+  width:100%;text-align:left;padding:14px;background:#fff;border:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;font-weight:900;
+}
+.faq-q i{color:var(--primary);transition:transform .2s ease}
+.faq-a{display:none;padding:0 14px 14px;color:#444;font-size:13px;line-height:1.45}
+.faq-item.open .faq-a{display:block}
+.faq-item.open .faq-q i{transform:rotate(180deg)}
+
+.toast{
+  position:fixed;left:50%;bottom:18px;transform:translateX(-50%);
+  background:rgba(17,17,17,.92);color:#fff;padding:12px 14px;border-radius:14px;font-weight:900;font-size:13px;
+  display:none;z-index:5000;box-shadow:0 12px 28px rgba(0,0,0,.25);
+}
+.toast.show{display:block;animation: toastIn .18s ease forwards;}
+@keyframes toastIn{
+  from{opacity:0; transform:translateX(-50%) translateY(8px);}
+  to{opacity:1; transform:translateX(-50%) translateY(0);}
+}
+
+/* =========================================================
+   ✅ FOOTER + LINKS LEGAIS
+   ========================================================= */
+footer{
+  background:#111;
+  color:#fff;
+  text-align:center;
+  padding:30px 20px;
+  font-size:14px;
+}
+
+.footer-phone{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  margin-top:6px;
+}
+
+.copy-btn{
+  border:1px solid rgba(255,255,255,.25);
+  background:rgba(255,255,255,.08);
+  color:#fff;
+  padding:8px 12px;
+  border-radius:12px;
+  cursor:pointer;
+  font-weight:900;
+  transition:filter .2s ease, transform .2s ease;
+}
+.copy-btn:hover{filter:brightness(1.06); transform:translateY(-1px);}
+.copy-btn:active{transform:translateY(0);}
+
+.footer-links{
+  margin-top:14px;
+  display:flex;
+  justify-content:center;
+  gap:12px;
+  flex-wrap:wrap;
+}
+.footer-links a{
+  color:#fff;
+  opacity:.9;
+  text-decoration:none;
+  font-weight:900;
+  border:1px solid rgba(255,255,255,.18);
+  background:rgba(255,255,255,.06);
+  padding:8px 12px;
+  border-radius:999px;
+}
+.footer-links a:hover{opacity:1}
+
+/* =========================================================
+   ✅ MODAL LEGAL
+   ========================================================= */
+.legal-modal{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.65);
+  display:none;
+  align-items:center;
+  justify-content:center;
+  padding:18px;
+  z-index:6000;
+}
+.legal-modal.show{display:flex;}
+.legal-box{
+  width:100%;
+  max-width:860px;
+  background:#fff;
+  border-radius:18px;
+  overflow:hidden;
+  box-shadow:0 18px 60px rgba(0,0,0,.28);
+}
+.legal-head{
+  padding:14px 16px;
+  background:#fafafa;
+  border-bottom:1px solid #eee;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+}
+.legal-head strong{font-size:15px}
+.legal-close{
+  width:40px;height:40px;border-radius:14px;
+  border:1px solid #eee;background:#fff;cursor:pointer;
+}
+.legal-body{
+  padding:16px;
+  max-height:72vh;
+  overflow:auto;
+  font-size:13px;
+  color:#333;
+  line-height:1.55;
+}
+.legal-body h4{margin:10px 0 6px;font-size:14px}
+.legal-body ul{margin-left:18px}
+
+/* =========================================================
+   ✅ LOGIN FAB + MODAL CLIENTE
+   ========================================================= */
+.login-fab{
+  position:fixed;
+  left:18px;
+  bottom:18px;
+  width:58px;
+  height:58px;
+  border-radius:50%;
+  background:var(--primary);
+  color:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:22px;
+  cursor:pointer;
+  z-index:2000;
+  box-shadow:0 12px 24px rgba(0,0,0,.18);
+  border:none;
+  transition:transform .2s ease, filter .2s ease;
+}
+.login-fab:hover{filter:brightness(.95); transform:translateY(-2px);}
+.login-fab:active{transform:translateY(0);}
+
+/* ✅ WHATSAPP FAB (novo - canto inferior direito) */
+.whats-fab{
+  position:fixed;
+  right:18px;
+  bottom:18px;
+  width:58px;
+  height:58px;
+  border-radius:50%;
+  background:var(--green);
+  color:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:24px;
+  cursor:pointer;
+  z-index:2000;
+  box-shadow:0 12px 24px rgba(0,0,0,.18);
+  border:none;
+  transition:transform .2s ease, filter .2s ease;
+}
+.whats-fab:hover{filter:brightness(.95); transform:translateY(-2px);}
+.whats-fab:active{transform:translateY(0);}
+.whats-fab span{
+  position:absolute;
+  right:70px;
+  background:rgba(17,17,17,.88);
+  color:#fff;
+  font-size:12px;
+  font-weight:900;
+  padding:8px 10px;
+  border-radius:12px;
+  white-space:nowrap;
+  opacity:0;
+  transform:translateX(6px);
+  transition:opacity .18s ease, transform .18s ease;
+  pointer-events:none;
+}
+.whats-fab:hover span{opacity:1; transform:translateX(0);}
+
+.client-modal{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.6);
+  display:none;
+  align-items:center;
+  justify-content:center;
+  padding:18px;
+  z-index:3000;
+  opacity:0;
+}
+.client-modal.is-open{
+  display:flex;
+  animation: modalFadeIn .18s ease forwards;
+}
+.client-modal.is-closing{
+  animation: modalFadeOut .18s ease forwards;
+}
+@keyframes modalFadeIn{from{opacity:0} to{opacity:1}}
+@keyframes modalFadeOut{from{opacity:1} to{opacity:0}}
+
+.client-box{
+  width:100%;
+  max-width:420px;
+  background:#fff;
+  border-radius:18px;
+  overflow:hidden;
+  box-shadow:0 18px 50px rgba(0,0,0,.28);
+  transform:scale(.96) translateY(8px);
+  opacity:.98;
+}
+.client-modal.is-open .client-box{animation: boxIn .22s ease forwards;}
+.client-modal.is-closing .client-box{animation: boxOut .18s ease forwards;}
+@keyframes boxIn{to{transform:scale(1) translateY(0); opacity:1;}}
+@keyframes boxOut{to{transform:scale(.98) translateY(10px); opacity:.6;}}
+
+.client-head{
+  background:linear-gradient(135deg,#ff7a00,#ff9a3c);
+  color:#fff;
+  padding:16px 18px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+}
+.client-head h3{font-size:16px;font-weight:900;}
+.client-close{
+  background:rgba(255,255,255,.2);
+  border:none;
+  color:#fff;
+  width:34px;height:34px;
+  border-radius:10px;
+  cursor:pointer;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  transition:transform .2s ease, filter .2s ease;
+}
+.client-close:hover{filter:brightness(1.05); transform:scale(1.03);}
+.client-body{padding:18px;}
+
+.client-form label{display:block;font-size:13px;margin:10px 0 6px;color:#333;}
+.client-form input{
+  width:100%;
+  padding:12px;
+  border:1px solid #ddd;
+  border-radius:12px;
+  outline:none;
+  font-size:14px;
+  transition:border-color .2s ease, box-shadow .2s ease;
+}
+.client-form input:focus{border-color:var(--primary);box-shadow:0 0 0 3px rgba(255,122,0,.15);}
+
+.field-error input{border-color:#e53935 !important;box-shadow:0 0 0 3px rgba(229,57,53,.12) !important;}
+.shake{animation: shake .25s ease;}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}50%{transform:translateX(6px)}75%{transform:translateX(-4px)}}
+
+.client-primary-btn{
+  width:100%;
+  margin-top:14px;
+  padding:12px;
+  border:none;
+  border-radius:14px;
+  background:var(--primary);
+  color:#fff;
+  font-weight:900;
+  cursor:pointer;
+  transition:filter .2s ease, transform .2s ease;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+}
+.client-primary-btn:hover{filter:brightness(.95);}
+.client-primary-btn:active{transform:scale(.99);}
+.client-primary-btn[disabled]{opacity:.85; cursor:not-allowed;}
+
+.btn-spinner{
+  width:16px;height:16px;
+  border:2px solid rgba(255,255,255,.55);
+  border-top-color:#fff;
+  border-radius:50%;
+  display:none;
+  animation: spin .8s linear infinite;
+}
+.client-primary-btn.is-loading .btn-spinner{display:inline-block;}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+.client-note{font-size:12px;color:#666;margin-top:10px;text-align:center;}
+
+.client-error{
+  display:none;margin-top:12px;padding:10px 12px;border-radius:12px;
+  background:rgba(229,57,53,.08);border:1px solid rgba(229,57,53,.25);
+  color:#b71c1c;font-size:12px;line-height:1.35;
+}
+.client-error.show{display:block;}
+
+.client-menu{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px;}
+.client-card{
+  border:1px solid #eee;border-radius:14px;padding:14px;text-align:left;cursor:pointer;
+  transition:transform .2s ease, box-shadow .2s ease;
+}
+.client-card:hover{transform:translateY(-2px);box-shadow:0 10px 18px rgba(0,0,0,.08);}
+.client-card i{color:var(--primary);font-size:18px;margin-bottom:8px;display:inline-block;}
+.client-card h4{font-size:14px;margin-bottom:4px;}
+.client-card p{font-size:12px;color:#666;}
+.client-logout{
+  margin-top:14px;width:100%;border:1px solid #eee;background:#fff;color:#222;
+  padding:12px;border-radius:14px;cursor:pointer;font-weight:900;transition:background .2s ease, transform .2s ease;
+}
+.client-logout:hover{background:#fafafa;}
+.client-logout:active{transform:scale(.99);}
+
+/* =========================================================
+   ✅ RESPONSIVO
+   ========================================================= */
+@media(max-width:980px){
+  .brand{min-width:auto}
+}
+@media(max-width:768px){
+  nav{display:none}
+  .menu-btn{display:inline-flex;align-items:center;justify-content:center;}
+  .mobile-menu{display:block}
+  .hero h1{font-size:26px}
+  .hero .btns a{width:100%}
+  .novo-item{grid-template-columns:1fr; text-align:left;}
+  .novo-arrow{display:none}
+  .novo-price{text-align:left}
+  .novo-price .valor{font-size:38px}
+  .novo-contratar{justify-content:flex-start}
+  .client-menu{grid-template-columns:1fr;}
+  .banner-card{flex-direction:column; align-items:flex-start;}
+  .banner-right{width:100%}
+  .banner-right button{width:100%}
+  .net-box{flex-direction:column; align-items:flex-start;}
+  .net-right{width:100%}
+  .net-right button{width:100%}
+  .qf.col-4,.qf.col-3,.qf.col-5{grid-column:span 12}
+}
+</style>
+</head>
+
+<body>
+
+<!-- ✅ TOPBAR -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="topbar-left">
+      <a class="top-pill" href="javascript:void(0)" onclick="openABMLocation()">
+        <i class="fa-solid fa-location-dot"></i> Maracás - BA
+      </a>
+      <a class="top-pill" href="javascript:void(0)" onclick="openPhoneAction()">
+        <i class="fa-solid fa-phone"></i> <span id="topPhone">(77) 99999-9999</span>
+      </a>
+      <span class="top-pill">
+        <i class="fa-regular fa-clock"></i> Seg–Sáb: 08h às 18h
+      </span>
+    </div>
+
+    <div class="topbar-right">
+      <a class="top-pill top-support" href="javascript:void(0)" onclick="openWhats('Olá! Preciso de suporte. Meu nome é:  | Problema: ')">
+        <i class="fa-solid fa-headset"></i> Suporte
+      </a>
+      <a class="top-pill" href="#feedback">
+        <i class="fa-solid fa-star"></i> Avaliações
+      </a>
+    </div>
+  </div>
+</div>
+
+<header>
+  <div class="brand">
+    <!-- ✅ LOGO robusta (não perde nada do layout) -->
+    <img id="brandLogo"
+         src="./logo.png"
+         alt="ABM Informática"
+         loading="eager"
+         onerror="this.onerror=null; this.src='./logo.png?v='+Date.now();">
+    <div class="brand-fallback" id="brandFallback">ABM</div>
+
+    <div class="txt">
+      <strong>ABM Informática</strong>
+      <span>Fibra Óptica • Maracás-BA</span>
+    </div>
+  </div>
+
+  <nav>
+    <a href="#planos">Planos</a>
+    <a href="#suporte">Suporte</a>
+    <a href="#feedback">Avaliações</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <div class="header-actions">
+    <a class="header-cta" href="javascript:void(0)" onclick="openWhats('Olá! Quero contratar um plano. Meu nome é:  | Endereço: ')">
+      <i class="fa-brands fa-whatsapp"></i> Contratar
+    </a>
+    <button class="header-login-btn" type="button" onclick="openClient()" aria-label="Login Área do Cliente" title="Área do Cliente">
+      <i class="fa-solid fa-user"></i> Login
+    </button>
+
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Abrir menu">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </div>
+</header>
+
+<!-- ✅ menu mobile -->
+<div class="mobile-overlay" id="mobileOverlay"></div>
+<aside class="mobile-menu" id="mobileMenu" aria-label="Menu mobile">
+  <div class="mm-head">
+    <strong>Menu</strong>
+    <button class="mm-close" id="mmClose" type="button" aria-label="Fechar menu">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+  </div>
+
+  <div class="mm-links">
+    <a href="#planos" onclick="closeMobileMenu()">Planos</a>
+    <a href="#suporte" onclick="closeMobileMenu()">Suporte</a>
+    <a href="#feedback" onclick="closeMobileMenu()">Avaliações</a>
+    <a href="#contato" onclick="closeMobileMenu()">Contato</a>
+  </div>
+
+  <div class="mm-actions">
+    <a class="header-cta" style="justify-content:center" href="javascript:void(0)" onclick="closeMobileMenu(); openWhats('Olá! Quero contratar um plano. Meu nome é:  | Endereço: ')">
+      <i class="fa-brands fa-whatsapp"></i> Contratar
+    </a>
+    <button class="header-login-btn" style="justify-content:center" type="button" onclick="closeMobileMenu(); openClient()">
+      <i class="fa-solid fa-user"></i> Login
+    </button>
+  </div>
+</aside>
+
+<section class="hero">
+  <h1>Internet Fibra Óptica em Maracás – BA</h1>
+  <p>Instalação rápida • Suporte local • Sem enrolação</p>
+
+  <div class="hero-chips">
+    <span class="chip"><i class="fa-solid fa-bolt"></i> Instalação rápida</span>
+    <span class="chip"><i class="fa-solid fa-headset"></i> Suporte local</span>
+    <span class="chip"><i class="fa-solid fa-shield"></i> Conexão estável</span>
+    <span class="chip"><i class="fa-solid fa-award"></i> +30 anos</span>
+  </div>
+
+  <div class="btns">
+    <a href="#planos">Ver Planos</a>
+    <a href="javascript:void(0)" onclick="openABMLocation()">Localização</a>
+  </div>
+</section>
+
+<!-- ✅ FORMULÁRIO RÁPIDO (novo) -->
+<section class="quick" aria-label="Formulário rápido">
+  <div class="quick-box">
+    <div class="quick-head">
+      <div>
+        <strong><i class="fa-solid fa-comment-dots"></i> Consulta rápida</strong>
+        <span>Preencha e envie no WhatsApp — mensagem vai pronta.</span>
+      </div>
+      <div class="review-badge" style="background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.28);color:#fff;">
+        <i class="fa-solid fa-shield-halved"></i> Atendimento seguro e rápido
+      </div>
+    </div>
+
+    <form id="quickForm" class="quick-form" onsubmit="return sendQuickForm(event)">
+      <div class="qf col-4">
+        <label for="qName">Seu nome</label>
+        <input id="qName" type="text" placeholder="Ex: Marcos" required>
+      </div>
+
+      <div class="qf col-5">
+        <label for="qAddr">Bairro / Endereço</label>
+        <input id="qAddr" type="text" placeholder="Ex: Centro, Rua..." required>
+      </div>
+
+      <div class="qf col-3">
+        <label for="qPhone">WhatsApp</label>
+        <input id="qPhone" type="text" inputmode="numeric" placeholder="(77) 9xxxx-xxxx" required>
+      </div>
+
+      <div class="qf col-12">
+        <label for="qTopic">Assunto</label>
+        <select id="qTopic" required>
+          <option value="Quero contratar um plano">Quero contratar um plano</option>
+          <option value="Quero consultar cobertura/viabilidade">Quero consultar cobertura/viabilidade</option>
+          <option value="Preciso de suporte (sem conexão)">Preciso de suporte (sem conexão)</option>
+          <option value="Preciso de suporte (lentidão/instabilidade)">Preciso de suporte (lentidão/instabilidade)</option>
+          <option value="Quero 2ª via / financeiro">Quero 2ª via / financeiro</option>
+          <option value="Outros">Outros</option>
+        </select>
+      </div>
+
+      <div class="quick-actions">
+        <button class="wa" type="submit"><i class="fa-brands fa-whatsapp"></i> Enviar no WhatsApp</button>
+        <button type="button" onclick="fillQuickDemo()"><i class="fa-solid fa-wand-magic-sparkles"></i> Preencher exemplo</button>
+      </div>
+
+      <div class="quick-note">Dica: quanto mais completo (bairro/rua), mais rápido a equipe consegue ajudar.</div>
+    </form>
+  </div>
+</section>
+
+<!-- ✅ Banners rotativos -->
+<section class="banners" aria-label="Banners">
+  <div class="banner-card" id="bannerCard">
+    <div class="banner-left">
+      <strong id="bannerTitle">Promoção de instalação</strong>
+      <span id="bannerDesc">Consulte condições e agenda pelo WhatsApp.</span>
+    </div>
+    <div class="banner-right">
+      <button type="button" id="bannerBtn" onclick="bannerAction()">Chamar no WhatsApp</button>
+    </div>
+  </div>
+
+  <div class="banner-dot" id="bannerDots" aria-label="Controle dos banners"></div>
+</section>
+
+<section class="actions">
+  <div class="action" data-action="localizacao">
+    <i class="fa fa-location-dot"></i>
+    <h4>Localização</h4>
+    <small>Ver no Google Maps</small>
+  </div>
+  <div class="action" data-action="2via">
+    <i class="fa fa-file-invoice"></i>
+    <h4>2ª Via</h4>
+    <small>Abrir área do cliente</small>
+  </div>
+  <div class="action" data-action="suporte">
+    <i class="fa fa-headset"></i>
+    <h4>Suporte</h4>
+    <small>Chamar no WhatsApp</small>
+  </div>
+  <div class="action" data-action="ligar">
+    <i class="fa fa-phone"></i>
+    <h4>Ligar</h4>
+    <small>No PC: copiar número</small>
+  </div>
+</section>
+
+<!-- ✅ Central de Suporte -->
+<section class="support-center" id="suporte">
+  <h2>Central de Suporte</h2>
+  <p>Escolha o tipo de atendimento para agilizar a solução. A mensagem já vai pronta no WhatsApp.</p>
+
+  <div class="support-grid">
+    <div class="support-card" onclick="openWhats(msgSemConexao())">
+      <i class="fa-solid fa-wifi"></i>
+      <strong>Sem conexão</strong>
+      <span>Sem internet total ou luz “LOS” piscando.</span>
+      <span class="pill"><i class="fa-brands fa-whatsapp"></i> Abrir suporte</span>
+    </div>
+
+    <div class="support-card" onclick="openWhats(msgLentidao())">
+      <i class="fa-solid fa-gauge-high"></i>
+      <strong>Lentidão / instabilidade</strong>
+      <span>Quedas, travamentos ou velocidade baixa.</span>
+      <span class="pill"><i class="fa-brands fa-whatsapp"></i> Abrir suporte</span>
+    </div>
+
+    <div class="support-card" onclick="openClient()">
+      <i class="fa-solid fa-file-invoice"></i>
+      <strong>2ª via e financeiro</strong>
+      <span>Emitir boleto/PIX, vencimentos e pagamentos.</span>
+      <span class="pill"><i class="fa-solid fa-user"></i> Área do cliente</span>
+    </div>
+  </div>
+</section>
+
+<!-- ✅ Status da rede -->
+<section class="net-status" aria-label="Status da rede">
+  <div class="net-box">
+    <div class="net-left">
+      <div class="net-icon"><i class="fa-solid fa-signal"></i></div>
+      <div>
+        <strong id="netTitle">Status da rede: Sem incidentes</strong>
+        <span id="netDesc">Operação normal. Caso esteja sem conexão, abra o suporte.</span>
+      </div>
+    </div>
+
+    <div class="net-right">
+      <div class="status-pill" id="statusPill">
+        <span class="status-dot" id="statusDot"></span>
+        <span id="statusText">ONLINE</span>
+      </div>
+      <button type="button" onclick="openWhats('Olá! Quero verificar o status da rede. Meu nome é:  | Bairro:  | Problema: ')">
+        <i class="fa-brands fa-whatsapp"></i> Falar com a ABM
+      </button>
+    </div>
+  </div>
+</section>
+
+<section id="planos" class="novos-planos">
+  <h2>NOVOS PLANOS</h2>
+  <p>Confira nossas opções atualizadas e contrate pelo WhatsApp.</p>
+
+  <div class="novos-wrap">
+    <div class="novo-item is-featured" data-plan="40MB → 100MB | R$ 59,90/mês">
+      <span class="badge-line"><i class="fa-solid fa-fire"></i> MAIS VENDIDO</span>
+      <div class="novo-left"><div class="novo-tag">ASSINE</div><div class="novo-speed">40MB</div></div>
+      <div class="novo-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="novo-mid"><div class="novo-tag">LEVE</div><div class="novo-speed">100MB</div></div>
+      <div class="novo-right novo-price"><small>por apenas</small><div class="valor">R$ 59,90</div><div class="mes">/mês</div></div>
+      <div class="novo-contratar">
+        <button type="button" onclick="contratarPlano(event,'40MB','100MB','R$ 59,90')"><i class="fa-brands fa-whatsapp"></i> Contratar</button>
+      </div>
+    </div>
+
+    <div class="novo-item" data-plan="50MB → 150MB | R$ 64,90/mês">
+      <div class="novo-left"><div class="novo-tag">ASSINE</div><div class="novo-speed">50MB</div></div>
+      <div class="novo-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="novo-mid"><div class="novo-tag">LEVE</div><div class="novo-speed">150MB</div></div>
+      <div class="novo-right novo-price"><small>por apenas</small><div class="valor">R$ 64,90</div><div class="mes">/mês</div></div>
+      <div class="novo-contratar">
+        <button type="button" onclick="contratarPlano(event,'50MB','150MB','R$ 64,90')"><i class="fa-brands fa-whatsapp"></i> Contratar</button>
+      </div>
+    </div>
+
+    <div class="novo-item" data-plan="80MB → 250MB | R$ 74,90/mês">
+      <div class="novo-left"><div class="novo-tag">ASSINE</div><div class="novo-speed">80MB</div></div>
+      <div class="novo-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="novo-mid"><div class="novo-tag">LEVE</div><div class="novo-speed">250MB</div></div>
+      <div class="novo-right novo-price"><small>por apenas</small><div class="valor">R$ 74,90</div><div class="mes">/mês</div></div>
+      <div class="novo-contratar">
+        <button type="button" onclick="contratarPlano(event,'80MB','250MB','R$ 74,90')"><i class="fa-brands fa-whatsapp"></i> Contratar</button>
+      </div>
+    </div>
+
+    <div class="novo-item" data-plan="130MB → 500MB | R$ 89,90/mês">
+      <div class="novo-left"><div class="novo-tag">ASSINE</div><div class="novo-speed">130MB</div></div>
+      <div class="novo-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="novo-mid"><div class="novo-tag">LEVE</div><div class="novo-speed">500MB</div></div>
+      <div class="novo-right novo-price"><small>por apenas</small><div class="valor">R$ 89,90</div><div class="mes">/mês</div></div>
+      <div class="novo-contratar">
+        <button type="button" onclick="contratarPlano(event,'130MB','500MB','R$ 89,90')"><i class="fa-brands fa-whatsapp"></i> Contratar</button>
+      </div>
+    </div>
+
+    <div class="novo-item" data-plan="200MB → 700MB | R$ 149,90/mês">
+      <div class="novo-left"><div class="novo-tag">ASSINE</div><div class="novo-speed">200MB</div></div>
+      <div class="novo-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="novo-mid"><div class="novo-tag">LEVE</div><div class="novo-speed">700MB</div></div>
+      <div class="novo-right novo-price"><small>por apenas</small><div class="valor">R$ 149,90</div><div class="mes">/mês</div></div>
+      <div class="novo-contratar">
+        <button type="button" onclick="contratarPlano(event,'200MB','700MB','R$ 149,90')"><i class="fa-brands fa-whatsapp"></i> Contratar</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="novos-extra">
+    <div><b>@abmfibra</b> • <b>(73) 3533-2350</b> • Há mais de <b>30 anos</b></div>
+  </div>
+</section>
+
+<section class="compare" id="comparativo">
+  <h2>Comparativo rápido</h2>
+  <p>Escolha o plano ideal para sua casa. O recomendado atende bem streaming, redes sociais e múltiplos dispositivos.</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Plano</th>
+          <th>Indicado para</th>
+          <th>Benefícios</th>
+          <th>Ação</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>100MB</b> <span class="badge-rec"><i class="fa-solid fa-thumbs-up"></i> Recomendado</span></td>
+          <td>Casa / família</td>
+          <td>Streaming • redes sociais • multi dispositivos</td>
+          <td><button class="btn-mini" onclick="openWhats('Olá! Quero contratar o plano 100MB (Recomendado). Meu nome é:  | Endereço: ')"><i class="fa-brands fa-whatsapp"></i> Contratar</button></td>
+        </tr>
+        <tr>
+          <td><b>150MB</b></td>
+          <td>Casa + trabalho</td>
+          <td>Reuniões • streaming • mais folga</td>
+          <td><button class="btn-mini" onclick="openWhats('Olá! Quero contratar o plano 150MB. Meu nome é:  | Endereço: ')"><i class="fa-brands fa-whatsapp"></i> Contratar</button></td>
+        </tr>
+        <tr>
+          <td><b>250MB</b></td>
+          <td>Heavy streaming</td>
+          <td>Vários streams • downloads melhores</td>
+          <td><button class="btn-mini" onclick="openWhats('Olá! Quero contratar o plano 250MB. Meu nome é:  | Endereço: ')"><i class="fa-brands fa-whatsapp"></i> Contratar</button></td>
+        </tr>
+        <tr>
+          <td><b>500MB</b></td>
+          <td>Gamer/empresa</td>
+          <td>Alta velocidade • estabilidade</td>
+          <td><button class="btn-mini" onclick="openWhats('Olá! Quero contratar o plano 500MB. Meu nome é:  | Endereço: ')"><i class="fa-brands fa-whatsapp"></i> Contratar</button></td>
+        </tr>
+        <tr>
+          <td><b>700MB</b></td>
+          <td>Máximo desempenho</td>
+          <td>Uso intenso • vários dispositivos</td>
+          <td><button class="btn-mini" onclick="openWhats('Olá! Quero contratar o plano 700MB. Meu nome é:  | Endereço: ')"><i class="fa-brands fa-whatsapp"></i> Contratar</button></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="feedback" id="feedback">
+  <h2>Dúvidas e Avaliações</h2>
+  <p class="sub">Se o endpoint estiver configurado, as avaliações são carregadas automaticamente do Google.</p>
+
+  <div class="rating-summary">
+    <div class="rating-left">
+      <div class="rating-badge"><i class="fa-solid fa-star"></i></div>
+      <div class="rating-score">
+        <strong id="ratingTitle">4,9/5 - Atendimento e suporte</strong>
+        <div class="stars" aria-label="4.9 estrelas" id="ratingStars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star-half-stroke"></i>
+        </div>
+        <span style="font-size:12px;color:#666" id="ratingSub">Baseado em feedbacks de clientes</span>
+      </div>
+    </div>
+
+    <div class="rating-actions">
+      <a href="javascript:void(0)" onclick="openWhats('Olá! Quero enviar uma avaliação / elogio. Meu nome é: ')">
+        <i class="fa-solid fa-comment-dots"></i> Enviar elogio
+      </a>
+      <a href="javascript:void(0)" onclick="openWhats('Olá! Tenho uma dúvida sobre planos/instalação. Minha dúvida é: ')">
+        <i class="fa-solid fa-circle-question"></i> Tirar dúvida
+      </a>
+      <a href="javascript:void(0)" onclick="openABMLocation()">
+        <i class="fa-brands fa-google"></i> Ver no Google
+      </a>
+    </div>
+  </div>
+
+  <div class="review-scroll" aria-label="Carrossel de avaliações" id="reviewsContainer">
+    <div class="review-card">
+      <div class="review-top">
+        <div class="review-user">
+          <div class="avatar">M</div>
+          <div><strong>Mariana</strong><span>Cliente - Centro</span></div>
+        </div>
+        <div class="stars" title="5 estrelas">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        </div>
+      </div>
+      <div class="review-text">“Instalação rápida e internet estável. Quando precisei de suporte, resolveram na hora.”</div>
+    </div>
+
+    <div class="review-card">
+      <div class="review-top">
+        <div class="review-user">
+          <div class="avatar">J</div>
+          <div><strong>João</strong><span>Cliente - Vila</span></div>
+        </div>
+        <div class="stars" title="5 estrelas">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        </div>
+      </div>
+      <div class="review-text">“Plano com ótimo custo-benefício. Atendimento pelo WhatsApp é muito prático.”</div>
+    </div>
+
+    <div class="review-card">
+      <div class="review-top">
+        <div class="review-user">
+          <div class="avatar">A</div>
+          <div><strong>Ana</strong><span>Cliente - Bairro Novo</span></div>
+        </div>
+        <div class="stars" title="4 estrelas">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+        </div>
+      </div>
+      <div class="review-text">“Equipe educada e pontual. A conexão melhorou muito aqui em casa.”</div>
+    </div>
+
+    <div class="review-card">
+      <div class="review-top">
+        <div class="review-user">
+          <div class="avatar">R</div>
+          <div><strong>Rafael</strong><span>Cliente - Zona Rural</span></div>
+        </div>
+        <div class="stars" title="5 estrelas">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        </div>
+      </div>
+      <div class="review-text">“Muito bom! Suporte local e sem enrolação. Recomendo.”</div>
+    </div>
+  </div>
+
+  <div class="faq">
+    <h3>Dúvidas frequentes</h3>
+
+    <div class="faq-item">
+      <button class="faq-q" type="button">
+        Como faço para emitir a 2ª via?
+        <i class="fa-solid fa-chevron-down"></i>
+      </button>
+      <div class="faq-a">Clique em <b>2ª Via</b> nos botões do site ou em <b>Login</b> no topo para abrir a Área do Cliente (demo). Em breve a integração completa estará disponível.</div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" type="button">
+        Quanto tempo demora a instalação?
+        <i class="fa-solid fa-chevron-down"></i>
+      </button>
+      <div class="faq-a">Normalmente é rápida e agendada conforme a disponibilidade. Você pode falar com a equipe pelo WhatsApp para confirmar o melhor horário.</div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" type="button">
+        O Wi-Fi está incluso?
+        <i class="fa-solid fa-chevron-down"></i>
+      </button>
+      <div class="faq-a">Os planos podem incluir Wi-Fi conforme a condição comercial. Se quiser, chame no WhatsApp e confirme o plano ideal para sua necessidade.</div>
+    </div>
+  </div>
+</section>
+
+<footer id="contato">
+  <p>📍 Maracás – BA</p>
+
+  <div class="footer-phone">
+    <span>📞 (77) 99999-9999</span>
+    <button class="copy-btn" type="button" onclick="copyPhone()">
+      <i class="fa-regular fa-copy"></i> Copiar
+    </button>
+  </div>
+
+  <div class="footer-links">
+    <a href="javascript:void(0)" onclick="openLegal('privacidade')"><i class="fa-solid fa-shield-halved"></i> Privacidade</a>
+    <a href="javascript:void(0)" onclick="openLegal('termos')"><i class="fa-solid fa-file-signature"></i> Termos</a>
+  </div>
+
+  <p style="margin-top:12px">© ABM Informática</p>
+</footer>
+
+<!-- ✅ MODAL LEGAL -->
+<div class="legal-modal" id="legalModal" aria-hidden="true">
+  <div class="legal-box" role="dialog" aria-modal="true" aria-label="Conteúdo legal">
+    <div class="legal-head">
+      <strong id="legalTitle">Política</strong>
+      <button class="legal-close" type="button" onclick="closeLegal()" aria-label="Fechar">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="legal-body" id="legalBody"></div>
+  </div>
+</div>
+
+<!-- ✅ BOTÃO LOGIN FLUTUANTE -->
+<button class="login-fab" id="loginFab" aria-label="Login Área do Cliente" title="Área do Cliente">
+  <i class="fa-solid fa-user"></i>
+</button>
+
+<!-- ✅ BOTÃO WHATSAPP FLUTUANTE (novo) -->
+<button class="whats-fab" id="whatsFab" aria-label="WhatsApp" title="Falar no WhatsApp" onclick="openWhats('Olá! Vim pelo site da ABM. Meu nome é:  | Assunto: ')">
+  <i class="fa-brands fa-whatsapp"></i>
+  <span>Falar no WhatsApp</span>
+</button>
+
+<!-- ✅ MODAL ÁREA DO CLIENTE -->
+<div class="client-modal" id="clientModal" aria-hidden="true">
+  <div class="client-box" role="dialog" aria-modal="true" aria-label="Área do Cliente">
+    <div class="client-head">
+      <h3><i class="fa-solid fa-user-lock"></i> Área do Cliente</h3>
+      <button class="client-close" id="clientClose" aria-label="Fechar">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <div class="client-body">
+      <div id="clientLogin">
+        <form class="client-form" id="clientForm" onsubmit="return fakeLogin(event)" autocomplete="off">
+          <label for="cpf">CPF</label>
+          <div id="cpfWrap">
+            <input id="cpf" type="text" inputmode="numeric" placeholder="Digite seu CPF" autocomplete="off">
+          </div>
+
+          <label for="senha">Senha</label>
+          <div style="position:relative" id="senhaWrap">
+            <input id="senha" type="password" placeholder="Digite sua senha" style="padding-right:42px" autocomplete="new-password">
+            <i class="fa-solid fa-eye"
+               id="toggleSenha"
+               onclick="toggleSenha()"
+               style="position:absolute;right:14px;top:50%;transform:translateY(-50%);cursor:pointer;color:#999;">
+            </i>
+          </div>
+
+          <button class="client-primary-btn" id="btnEntrar" type="submit">
+            <span class="btn-spinner" aria-hidden="true"></span>
+            <span id="btnText">Entrar</span>
+          </button>
+
+          <div class="client-error" id="clientError"></div>
+          <div class="client-note">DEMO: CPF <b>00000000000</b> • Senha <b>123456789</b></div>
+        </form>
+      </div>
+
+      <div id="clientPanel" style="display:none;">
+        <div class="client-menu">
+          <div class="client-card" onclick="openFeature('2ª via do boleto')">
+            <i class="fa-solid fa-file-invoice"></i><h4>2ª Via</h4><p>Emitir boleto/PIX</p>
+          </div>
+          <div class="client-card" onclick="openFeature('vencimentos')">
+            <i class="fa-solid fa-calendar-days"></i><h4>Vencimentos</h4><p>Próximas datas</p>
+          </div>
+          <div class="client-card" onclick="openFeature('pagamentos já feitos')">
+            <i class="fa-solid fa-receipt"></i><h4>Pagamentos</h4><p>Histórico</p>
+          </div>
+          <div class="client-card" onclick="openFeature('consumo de dados')">
+            <i class="fa-solid fa-chart-line"></i><h4>Consumo</h4><p>Uso e status</p>
+          </div>
+        </div>
+        <button class="client-logout" onclick="logoutClient()">Sair</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* =========================================================
+   ✅ CONFIGURAÇÕES
+   ========================================================= */
+const WHATS_NUMBER = "5577999999999";
+const PHONE_NUMBER_DISPLAY = "(77) 99999-9999";
+const PHONE_NUMBER_TEL = "+5577999999999";
+
+const ABM_MAPS_DIRECT_URL = ""; // se quiser colocar link fixo do maps
+const ABM_MAPS_QUERY = "ABM Informática Maracás BA";
+
+/* ✅ Status manual da rede (troque quando precisar)
+   ONLINE | WARN | DOWN
+*/
+const NETWORK_STATUS = {
+  mode: "ONLINE",
+  title: "Status da rede: Sem incidentes",
+  desc: "Operação normal. Caso esteja sem conexão, abra o suporte."
+};
+
+/* ✅ Avaliações Google (Opção A)
+   - Coloque aqui a URL do seu endpoint que retorna JSON com reviews.
+   - Se estiver vazio, o site mantém as avaliações fallback.
+*/
+const GOOGLE_REVIEWS_ENDPOINT = "";
+
+/* =========================================================
+   ✅ LOGO fallback (não quebra nunca)
+   ========================================================= */
+(function(){
+  const img = document.getElementById("brandLogo");
+  const fallback = document.getElementById("brandFallback");
+  if(!img || !fallback) return;
+
+  const candidates = ["./logo.png","./logo.PNG","./Logo.png","./LOGO.png","./logo.jpg","./logo.jpeg","./logo.webp"];
+  let i = 0;
+
+  function showFallback(){
+    img.style.display = "none";
+    fallback.style.display = "flex";
+  }
+
+  img.addEventListener("error", () => {
+    i++;
+    if(i < candidates.length){
+      img.src = candidates[i] + "?v=" + Date.now();
+    }else{
+      showFallback();
+    }
+  });
+
+  // força cache-bust na primeira carga também
+  img.src = candidates[0] + "?v=" + Date.now();
+})();
+
+/* =========================================================
+   ✅ HELPERS
+   ========================================================= */
+function openWhats(text){
+  const url = "https://wa.me/" + WHATS_NUMBER + "?text=" + encodeURIComponent(text);
+  window.open(url, "_blank");
+}
+function openMaps(query){
+  const url = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(query);
+  window.open(url, "_blank");
+}
+function openABMLocation(){
+  if(ABM_MAPS_DIRECT_URL && ABM_MAPS_DIRECT_URL.trim().length > 5){
+    window.open(ABM_MAPS_DIRECT_URL, "_blank");
+  }else{
+    openMaps(ABM_MAPS_QUERY);
+  }
+}
+function isMobileLike(){
+  return window.matchMedia && window.matchMedia("(pointer:coarse)").matches;
+}
+const toastEl = document.getElementById("toast");
+let toastTimer = null;
+function toast(msg){
+  clearTimeout(toastTimer);
+  toastEl.textContent = msg;
+  toastEl.classList.add("show");
+  toastTimer = setTimeout(()=> toastEl.classList.remove("show"), 2200);
+}
+async function copyToClipboard(text){
+  try{ await navigator.clipboard.writeText(text); return true; }
+  catch(e){
+    try{
+      const ta = document.createElement("textarea");
+      ta.value = text; ta.style.position = "fixed"; ta.style.left = "-9999px";
+      document.body.appendChild(ta); ta.select(); document.execCommand("copy");
+      document.body.removeChild(ta); return true;
+    }catch(err){ return false; }
+  }
+}
+
+/* =========================================================
+   ✅ PHONE ACTION (topbar)
+   ========================================================= */
+async function openPhoneAction(){
+  if(isMobileLike()){
+    window.location.href = "tel:" + PHONE_NUMBER_TEL;
+  }else{
+    const ok = await copyToClipboard(PHONE_NUMBER_DISPLAY);
+    toast(ok ? `Telefone copiado: ${PHONE_NUMBER_DISPLAY}` : "Não foi possível copiar o telefone.");
+  }
+}
+
+/* =========================================================
+   ✅ FORMULÁRIO RÁPIDO (novo)
+   ========================================================= */
+function normalizePhoneBR(str){
+  const digits = (str || "").replace(/\D/g, "");
+  if(digits.length === 11) return `(${digits.slice(0,2)}) ${digits.slice(2,7)}-${digits.slice(7)}`;
+  if(digits.length === 10) return `(${digits.slice(0,2)}) ${digits.slice(2,6)}-${digits.slice(6)}`;
+  return str || "";
+}
+function fillQuickDemo(){
+  document.getElementById("qName").value = "Marcos";
+  document.getElementById("qAddr").value = "Centro - Maracás";
+  document.getElementById("qPhone").value = "(77) 99999-9999";
+  document.getElementById("qTopic").value = "Quero contratar um plano";
+  toast("Exemplo preenchido.");
+}
+function sendQuickForm(ev){
+  ev.preventDefault();
+  const name = document.getElementById("qName").value.trim();
+  const addr = document.getElementById("qAddr").value.trim();
+  const phone = normalizePhoneBR(document.getElementById("qPhone").value.trim());
+  const topic = document.getElementById("qTopic").value;
+
+  const msg =
+`Olá! Vim pelo site da ABM.
+Nome: ${name}
+Bairro/Endereço: ${addr}
+Meu WhatsApp: ${phone}
+Assunto: ${topic}
+
+Pode me atender por favor?`;
+
+  openWhats(msg);
+  return false;
+}
+document.getElementById("qPhone").addEventListener("input", (e)=>{
+  e.target.value = normalizePhoneBR(e.target.value);
+});
+
+/* =========================================================
+   ✅ MENSAGENS PRONTAS SUPORTE
+   ========================================================= */
+function msgSemConexao(){
+  return "Olá! Estou sem conexão.\n\n" +
+         "Nome: \n" +
+         "CPF (se tiver): \n" +
+         "Endereço/Bairro: \n" +
+         "Ponto de referência: \n" +
+         "O que está acontecendo: Sem internet total / luz LOS piscando.\n" +
+         "Já reiniciei o roteador? (sim/não): \n";
+}
+function msgLentidao(){
+  return "Olá! Estou com lentidão/instabilidade.\n\n" +
+         "Nome: \n" +
+         "Endereço/Bairro: \n" +
+         "Horário que ocorre: \n" +
+         "Acontece em qual dispositivo? (celular/PC/todos): \n" +
+         "A rede é 2.4G ou 5G? (se souber): \n" +
+         "Já reiniciei o roteador? (sim/não): \n";
+}
+
+/* =========================================================
+   ✅ STATUS DA REDE
+   ========================================================= */
+function applyNetworkStatus(){
+  const titleEl = document.getElementById("netTitle");
+  const descEl = document.getElementById("netDesc");
+  const pill = document.getElementById("statusPill");
+  const dot = document.getElementById("statusDot");
+  const text = document.getElementById("statusText");
+
+  titleEl.textContent = NETWORK_STATUS.title;
+  descEl.textContent = NETWORK_STATUS.desc;
+
+  pill.classList.remove("warn","down");
+  if(NETWORK_STATUS.mode === "ONLINE"){
+    text.textContent = "ONLINE";
+    dot.style.background = "var(--green)";
+  }else if(NETWORK_STATUS.mode === "WARN"){
+    pill.classList.add("warn");
+    text.textContent = "ATENÇÃO";
+    dot.style.background = "var(--primary)";
+  }else{
+    pill.classList.add("down");
+    text.textContent = "INSTABILIDADE";
+    dot.style.background = "var(--red)";
+  }
+}
+
+/* =========================================================
+   ✅ BANNERS ROTATIVOS
+   ========================================================= */
+const banners = [
+  {
+    title: "Promoção de instalação",
+    desc: "Consulte condições e agenda pelo WhatsApp.",
+    action: () => openWhats("Olá! Quero saber sobre promoção/instalação. Meu nome é:  | Endereço: ")
+  },
+  {
+    title: "Atendimento rápido no WhatsApp",
+    desc: "Suporte e contratação sem enrolação.",
+    action: () => openWhats("Olá! Quero atendimento rápido. Meu nome é:  | Assunto: ")
+  }
+];
+let bannerIndex = 0;
+
+function renderBannerDots(){
+  const dots = document.getElementById("bannerDots");
+  dots.innerHTML = "";
+  banners.forEach((_, i)=>{
+    const d = document.createElement("div");
+    d.className = "dot" + (i === bannerIndex ? " active" : "");
+    d.addEventListener("click", ()=> setBanner(i));
+    dots.appendChild(d);
+  });
+}
+function setBanner(i){
+  bannerIndex = i;
+  document.getElementById("bannerTitle").textContent = banners[i].title;
+  document.getElementById("bannerDesc").textContent = banners[i].desc;
+  renderBannerDots();
+}
+function bannerAction(){
+  banners[bannerIndex].action();
+}
+setInterval(()=>{
+  bannerIndex = (bannerIndex + 1) % banners.length;
+  setBanner(bannerIndex);
+}, 5000);
+
+/* =========================================================
+   ✅ AÇÕES
+   ========================================================= */
+function contratarPlano(ev, assine, leve, preco){
+  if(ev) ev.stopPropagation();
+  openWhats(`Olá! Quero contratar o plano: ASSINE ${assine} → LEVE ${leve} por ${preco}/mês. Meu nome é:  | Endereço: `);
+}
+document.querySelectorAll('.novo-item').forEach(row=>{
+  row.addEventListener('click', ()=>{
+    const info = row.getAttribute('data-plan') || '';
+    openWhats(`Olá! Quero contratar o plano ${info}. Meu nome é:  | Endereço: `);
+  });
+});
+document.querySelectorAll('.action[data-action]').forEach(card=>{
+  card.addEventListener('click', async ()=>{
+    const action = card.getAttribute('data-action');
+    if(action === "localizacao"){ openABMLocation(); return; }
+    if(action === "2via"){ openClient(); return; }
+    if(action === "suporte"){ openWhats("Olá! Preciso de suporte. Meu nome é:  | Problema: "); return; }
+    if(action === "ligar"){ openPhoneAction(); return; }
+  });
+});
+async function copyPhone(){
+  const ok = await copyToClipboard(PHONE_NUMBER_DISPLAY);
+  toast(ok ? `Telefone copiado: ${PHONE_NUMBER_DISPLAY}` : "Não foi possível copiar o telefone.");
+}
+
+/* =========================================================
+   ✅ MENU MOBILE
+   ========================================================= */
+const menuBtn = document.getElementById("menuBtn");
+const mobileMenu = document.getElementById("mobileMenu");
+const mobileOverlay = document.getElementById("mobileOverlay");
+const mmClose = document.getElementById("mmClose");
+
+function openMobileMenu(){
+  mobileOverlay.classList.add("show");
+  mobileMenu.classList.add("open");
+}
+function closeMobileMenu(){
+  mobileOverlay.classList.remove("show");
+  mobileMenu.classList.remove("open");
+}
+if(menuBtn){ menuBtn.addEventListener("click", openMobileMenu); }
+if(mmClose){ mmClose.addEventListener("click", closeMobileMenu); }
+if(mobileOverlay){ mobileOverlay.addEventListener("click", closeMobileMenu); }
+
+/* =========================================================
+   ✅ FAQ abre/fecha
+   ========================================================= */
+document.querySelectorAll('.faq-q').forEach(btn=>{
+  btn.addEventListener('click', ()=>{
+    const item = btn.closest('.faq-item');
+    item.classList.toggle('open');
+  });
+});
+
+/* =========================================================
+   ✅ MODAL LEGAL
+   ========================================================= */
+const legalModal = document.getElementById("legalModal");
+const legalTitle = document.getElementById("legalTitle");
+const legalBody = document.getElementById("legalBody");
+
+const LEGAL_TEXT = {
+  privacidade: `
+    <h4>Política de Privacidade</h4>
+    <p>Esta página é informativa. Quando você entra em contato conosco pelo WhatsApp/telefone, você fornece dados como nome, endereço e informações necessárias para atendimento.</p>
+    <ul>
+      <li><b>Finalidade:</b> atendimento, suporte e contratação.</li>
+      <li><b>Compartilhamento:</b> apenas quando necessário para prestação do serviço.</li>
+      <li><b>Segurança:</b> mantemos medidas para proteger os dados.</li>
+      <li><b>Contato:</b> você pode solicitar atualização/remoção de dados pelo WhatsApp.</li>
+    </ul>
+    <p><b>Observação:</b> adapte este texto conforme seu jurídico/contador orientar.</p>
+  `,
+  termos: `
+    <h4>Termos de Uso</h4>
+    <p>Ao usar este site, você concorda com os termos abaixo:</p>
+    <ul>
+      <li>As informações exibidas podem ser atualizadas sem aviso prévio.</li>
+      <li>Planos e valores podem variar conforme disponibilidade e condições comerciais.</li>
+      <li>Para contratação/atendimento, você será direcionado ao WhatsApp.</li>
+    </ul>
+    <p><b>Observação:</b> adapte este texto conforme seu jurídico/contador orientar.</p>
+  `
+};
+
+function openLegal(type){
+  legalTitle.textContent = type === "privacidade" ? "Privacidade" : "Termos";
+  legalBody.innerHTML = LEGAL_TEXT[type] || "<p>Conteúdo indisponível.</p>";
+  legalModal.classList.add("show");
+  legalModal.setAttribute("aria-hidden","false");
+}
+function closeLegal(){
+  legalModal.classList.remove("show");
+  legalModal.setAttribute("aria-hidden","true");
+}
+legalModal.addEventListener("click", (e)=>{ if(e.target === legalModal) closeLegal(); });
+document.addEventListener("keydown", (e)=>{ if(e.key === "Escape" && legalModal.classList.contains("show")) closeLegal(); });
+
+/* =========================================================
+   ✅ AVALIAÇÕES DO GOOGLE (se endpoint existir)
+   ========================================================= */
+function starIcons(rating){
+  const full = Math.floor(rating);
+  const half = (rating - full) >= 0.5 ? 1 : 0;
+  const empty = 5 - full - half;
+  let html = "";
+  for(let i=0;i<full;i++) html += '<i class="fa-solid fa-star"></i>';
+  if(half) html += '<i class="fa-solid fa-star-half-stroke"></i>';
+  for(let i=0;i<empty;i++) html += '<i class="fa-regular fa-star"></i>';
+  return html;
+}
+function renderGoogleReviews(payload){
+  const title = document.getElementById("ratingTitle");
+  const stars = document.getElementById("ratingStars");
+  const sub = document.getElementById("ratingSub");
+  const container = document.getElementById("reviewsContainer");
+
+  if(payload && typeof payload.rating === "number"){
+    title.textContent = `${payload.rating.toFixed(1).replace(".", ",")}/5 - Avaliações no Google`;
+    stars.innerHTML = starIcons(payload.rating);
+    const total = payload.user_ratings_total ? `• ${payload.user_ratings_total} avaliações` : "";
+    sub.textContent = `Fonte: Google ${total}`;
+  }
+
+  if(payload && Array.isArray(payload.reviews) && payload.reviews.length){
+    container.innerHTML = "";
+    payload.reviews.slice(0, 10).forEach(r=>{
+      const letter = (r.author_name || "?").trim().slice(0,1).toUpperCase();
+      const when = r.relative_time_description || "Google";
+      const text = (r.text || "").trim() || "Avaliação sem comentário.";
+      const rate = typeof r.rating === "number" ? r.rating : 5;
+
+      const card = document.createElement("div");
+      card.className = "review-card";
+      card.innerHTML = `
+        <div class="review-top">
+          <div class="review-user">
+            <div class="avatar">${letter}</div>
+            <div><strong>${escapeHTML(r.author_name || "Cliente")}</strong><span>${escapeHTML(when)}</span></div>
+          </div>
+          <div class="stars" title="${rate} estrelas">
+            ${starIcons(rate)}
+          </div>
+        </div>
+        <div class="review-text">${escapeHTML(text)}</div>
+      `;
+      container.appendChild(card);
+    });
+
+    toast("Avaliações do Google carregadas.");
+  }
+}
+function escapeHTML(str){
+  return String(str || "")
+    .replaceAll("&","&amp;")
+    .replaceAll("<","&lt;")
+    .replaceAll(">","&gt;")
+    .replaceAll('"',"&quot;")
+    .replaceAll("'","&#039;");
+}
+async function loadGoogleReviews(){
+  if(!GOOGLE_REVIEWS_ENDPOINT || GOOGLE_REVIEWS_ENDPOINT.trim().length < 8) return;
+  try{
+    const res = await fetch(GOOGLE_REVIEWS_ENDPOINT, { cache: "no-store" });
+    if(!res.ok) throw new Error("HTTP " + res.status);
+    const data = await res.json();
+    renderGoogleReviews(data);
+  }catch(e){
+    // mantém fallback
+  }
+}
+
+/* =========================================================
+   ✅ MODAL (login)
+   ========================================================= */
+const clientModal = document.getElementById('clientModal');
+const loginFab = document.getElementById('loginFab');
+const clientClose = document.getElementById('clientClose');
+
+loginFab.addEventListener('click', openClient);
+clientClose.addEventListener('click', closeClient);
+
+clientModal.addEventListener('click', (e) => { if(e.target === clientModal) closeClient(); });
+document.addEventListener('keydown', (e) => { if(e.key === 'Escape' && clientModal.classList.contains('is-open')) closeClient(); });
+
+function openClient(){
+  clientModal.style.display = 'flex';
+  clientModal.classList.remove('is-closing');
+  clientModal.classList.add('is-open');
+  clientModal.setAttribute('aria-hidden','false');
+
+  document.getElementById('clientLogin').style.display = 'block';
+  document.getElementById('clientPanel').style.display = 'none';
+
+  document.getElementById('cpf').value = '';
+  document.getElementById('senha').value = '';
+
+  const senhaInput = document.getElementById('senha');
+  const icon = document.getElementById('toggleSenha');
+  senhaInput.type = 'password';
+  icon.className = 'fa-solid fa-eye';
+
+  clearError();
+  setTimeout(()=> document.getElementById('cpf').focus(), 80);
+}
+function closeClient(){
+  if(!clientModal.classList.contains('is-open')) return;
+  clientModal.classList.remove('is-open');
+  clientModal.classList.add('is-closing');
+  clientModal.setAttribute('aria-hidden','true');
+  setTimeout(() => {
+    clientModal.classList.remove('is-closing');
+    clientModal.style.display = 'none';
+  }, 180);
+}
+
+/* CPF máscara */
+const cpfInput = document.getElementById('cpf');
+cpfInput.addEventListener('input', () => {
+  const digits = onlyNumbers(cpfInput.value).slice(0, 11);
+  cpfInput.value = maskCPF(digits);
+  clearError(false);
+});
+function maskCPF(d){
+  const p1 = d.slice(0,3), p2 = d.slice(3,6), p3 = d.slice(6,9), p4 = d.slice(9,11);
+  let out = p1;
+  if(p2) out += "." + p2;
+  if(p3) out += "." + p3;
+  if(p4) out += "-" + p4;
+  return out;
+}
+function onlyNumbers(str){ return (str || "").replace(/\D/g, ""); }
+
+/* Erro inline */
+const clientError = document.getElementById('clientError');
+const clientForm = document.getElementById('clientForm');
+const cpfWrap = document.getElementById('cpfWrap');
+const senhaWrap = document.getElementById('senhaWrap');
+const btnEntrar = document.getElementById('btnEntrar');
+const btnText = document.getElementById('btnText');
+
+function showError(message, highlightCPF=true, highlightSenha=true){
+  clientError.textContent = message;
+  clientError.classList.add('show');
+  if(highlightCPF) cpfWrap.classList.add('field-error');
+  if(highlightSenha) senhaWrap.classList.add('field-error');
+  clientForm.classList.remove('shake');
+  void clientForm.offsetWidth;
+  clientForm.classList.add('shake');
+}
+function clearError(clearHighlights=true){
+  clientError.classList.remove('show');
+  clientError.textContent = '';
+  if(clearHighlights){
+    cpfWrap.classList.remove('field-error');
+    senhaWrap.classList.remove('field-error');
+  }
+}
+
+/* Login fake */
+function setLoading(isLoading){
+  if(isLoading){
+    btnEntrar.classList.add('is-loading');
+    btnEntrar.setAttribute('disabled','disabled');
+    btnText.textContent = 'Entrando...';
+  }else{
+    btnEntrar.classList.remove('is-loading');
+    btnEntrar.removeAttribute('disabled');
+    btnText.textContent = 'Entrar';
+  }
+}
+function fakeLogin(ev){
+  ev.preventDefault();
+  const cpfDigits = onlyNumbers(document.getElementById('cpf').value);
+  const senha = document.getElementById('senha').value.trim();
+  if(cpfDigits.length !== 11){ showError('CPF inválido. Digite os 11 números do CPF.', true, false); return false; }
+  if(senha.length < 1){ showError('Digite sua senha para continuar.', false, true); return false; }
+
+  clearError(); setLoading(true);
+  setTimeout(() => {
+    const CPF_DEMO = "00000000000";
+    const SENHA_DEMO = "123456789";
+    if (cpfDigits === CPF_DEMO && senha === SENHA_DEMO) {
+      document.getElementById('clientLogin').style.display = 'none';
+      document.getElementById('clientPanel').style.display = 'block';
+      document.getElementById('cpf').value = '';
+      document.getElementById('senha').value = '';
+      clearError();
+    } else {
+      showError('CPF ou senha inválidos. Use os dados DEMO informados abaixo.', true, true);
+    }
+    setLoading(false);
+  }, 450);
+  return false;
+}
+function logoutClient(){
+  document.getElementById('clientPanel').style.display = 'none';
+  document.getElementById('clientLogin').style.display = 'block';
+  document.getElementById('cpf').value = '';
+  document.getElementById('senha').value = '';
+  const senhaInput = document.getElementById('senha');
+  const icon = document.getElementById('toggleSenha');
+  senhaInput.type = 'password';
+  icon.className = 'fa-solid fa-eye';
+  clearError();
+}
+function openFeature(featureName){ alert("Em breve: " + featureName + " (integração com sistema)."); }
+function toggleSenha(){
+  const input = document.getElementById("senha");
+  const icon = document.getElementById("toggleSenha");
+  if(input.type === "password"){ input.type = "text"; icon.className = "fa-solid fa-eye-slash"; }
+  else{ input.type = "password"; icon.className = "fa-solid fa-eye"; }
+}
+
+/* =========================================================
+   ✅ INIT
+   ========================================================= */
+document.getElementById("topPhone").textContent = PHONE_NUMBER_DISPLAY;
+setBanner(0);
+applyNetworkStatus();
+loadGoogleReviews();
+</script>
+
+</body>
+</html>
